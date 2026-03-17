@@ -1,0 +1,6 @@
+- trange 사용
+- torch.load 시 weight_only = False 사용 (pytorch 버전 이슈)
+- 시드 설정 (42)
+- early stop 구현 (patience = 5)
+- 마지막 timespan도 처리 (기존엔 timespan 충족 못하면 학습 안함)
+- timeseries 변수 삭제
